@@ -1,0 +1,82 @@
+.bar {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  height: var(--titlebar-h);
+  padding-left: var(--sp-4);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-side);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-weight: 600;
+  pointer-events: none;
+}
+.brand img {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  padding: 0 8px;
+  margin-left: auto;
+  border-radius: 11px;
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+  background: var(--bg-hover);
+  pointer-events: auto;
+}
+.status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.ok i {
+  background: var(--ok);
+}
+.warn {
+  color: var(--warn);
+}
+.bad {
+  color: var(--bad);
+}
+.red {
+  margin-left: 0;
+  color: var(--bad);
+}
+.controls {
+  display: flex;
+  height: 100%;
+}
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--fg-2);
+}
+.controls button:hover {
+  background: var(--bg-active);
+  color: var(--fg);
+}
+.controls .close:hover {
+  background: #e81123;
+  color: #fff;
+}
+.controls svg {
+  width: 14px;
+  height: 14px;
+}
+.bar:not(:has(.controls)) .status {
+  margin-right: var(--sp-4);
+}

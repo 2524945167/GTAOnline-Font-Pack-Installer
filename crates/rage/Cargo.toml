@@ -1,0 +1,18 @@
+[package]
+name = "rage"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+cityhasher = "0.1"
+flate2 = "1"
+rayon = "1"
+sha2 = "0.10"
+thiserror.workspace = true
+regex = "1"
+crc32fast = "1"
+swf = { version = "0.3", default-features = false }

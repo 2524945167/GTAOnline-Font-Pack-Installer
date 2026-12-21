@@ -1,0 +1,217 @@
+.wrap {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding-right: 2px;
+}
+.notice {
+  margin: var(--sp-6) 0;
+  text-align: center;
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+}
+.warn {
+  margin: 0;
+  padding: 7px 10px;
+  border-radius: var(--r-sm);
+  background: var(--warn-soft);
+  color: var(--warn);
+  font-size: var(--fs-sm);
+}
+.bad {
+  margin: 0;
+  padding: 7px 10px;
+  border-radius: var(--r-sm);
+  background: var(--bad-soft);
+  color: var(--bad);
+  font-size: var(--fs-sm);
+}
+.secHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.secHead h4,
+.section h4 {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--fg);
+}
+.secHead small,
+.section small {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+}
+.colorGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.groupBlock {
+  display: flex;
+  flex-direction: column;
+}
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px 4px 4px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--bg-input);
+}
+.slotBtn {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 8px;
+  align-items: center;
+  padding: 5px 7px;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--fg-2);
+  text-align: left;
+  transition: background var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+}
+.slotBtn:hover {
+  background: var(--bg-hover);
+  color: var(--fg);
+}
+.slotActive {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--fg);
+}
+.chip {
+  grid-row: 1 / 3;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--c);
+  box-shadow: inset 0 0 0 1px rgba(128, 128, 128, 0.35);
+}
+.slotBad .chip {
+  background: repeating-linear-gradient(45deg, transparent 0 4px, rgba(242, 85, 90, 0.55) 4px 6px);
+  box-shadow: inset 0 0 0 1px var(--bad);
+}
+.slotBad .slotVal {
+  color: var(--bad);
+}
+.slotName {
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+}
+.slotVal {
+  font-size: var(--fs-sm);
+  color: inherit;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.idx {
+  font-family: var(--mono);
+  font-style: normal;
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+}
+.delBtn {
+  flex: none;
+  border: 0;
+  background: transparent;
+  padding: 4px 6px;
+  border-radius: var(--r-sm);
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+}
+.delBtn:hover:not(:disabled) {
+  color: var(--bad);
+  background: var(--bad-soft);
+}
+.delBtn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding-top: var(--sp-1);
+}
+.liveries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.liveryTag {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-input);
+  color: var(--fg-2);
+  font-size: var(--fs-sm);
+}
+.plateGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 6px;
+}
+.plateCard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-input);
+  color: var(--fg-2);
+  text-align: left;
+  transition: background var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+}
+.plateCard:hover {
+  background: var(--bg-hover);
+  border-color: var(--line-strong);
+  color: var(--fg);
+}
+.plateOn {
+  color: var(--fg);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.plateCheck {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  border: 1.5px solid var(--line-strong);
+  color: transparent;
+}
+.plateCheck svg {
+  width: 11px;
+  height: 11px;
+  stroke-width: 3;
+}
+.plateOn .plateCheck {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+}
+.plateName {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

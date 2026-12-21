@@ -1,0 +1,129 @@
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.step {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  align-items: center;
+  column-gap: 10px;
+  min-height: 30px;
+}
+.mark {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+.mark svg {
+  width: 13px;
+  height: 13px;
+}
+.done .mark {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+.error .mark {
+  background: var(--bad-soft);
+  color: var(--bad);
+}
+.run .mark {
+  color: var(--accent);
+}
+.done .label {
+  color: var(--fg-2);
+}
+.time {
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+}
+.bar {
+  grid-column: 2 / -1;
+  height: 4px;
+  margin: 2px 0 6px;
+  border-radius: 2px;
+  background: var(--line);
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width var(--t);
+}
+.sub {
+  grid-column: 2 / -1;
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.note {
+  display: flex;
+  gap: var(--sp-2);
+  margin-top: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r);
+  background: var(--warn-soft);
+  color: var(--fg);
+  font-size: var(--fs-sm);
+}
+.note svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  margin-top: 2px;
+  color: var(--warn);
+}
+.error {
+  margin: var(--sp-3) 0 0;
+  padding: var(--sp-3);
+  max-height: 160px;
+  overflow: auto;
+  border-radius: var(--r);
+  background: var(--bad-soft);
+  font-family: var(--mono);
+  font-size: var(--fs-sm);
+  white-space: pre-wrap;
+}
+.log {
+  margin-top: var(--sp-3);
+}
+.log summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+  list-style: none;
+}
+.log summary svg {
+  width: 13px;
+  height: 13px;
+  transition: transform var(--t);
+}
+.log[open] summary svg {
+  transform: rotate(90deg);
+}
+.log pre {
+  max-height: 200px;
+  overflow: auto;
+  margin: var(--sp-2) 0 0;
+  padding: var(--sp-3);
+  border-radius: var(--r);
+  background: var(--bg-input);
+  font-family: var(--mono);
+  font-size: var(--fs-xs);
+}

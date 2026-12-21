@@ -1,0 +1,101 @@
+.picker {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: var(--sp-4);
+}
+.plane {
+  position: relative;
+  height: 120px;
+  border-radius: var(--r);
+  background: linear-gradient(to top, #000, transparent), linear-gradient(to right, #fff, hsl(calc(var(--h) * 1deg) 100% 50%));
+  touch-action: none;
+  cursor: crosshair;
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+.hue,
+.alpha {
+  position: relative;
+  height: 12px;
+  border-radius: 6px;
+  touch-action: none;
+}
+.hue {
+  background: linear-gradient(to right, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+}
+.alpha {
+  background: linear-gradient(to right, transparent, var(--c)), repeating-conic-gradient(#888 0 25%, #ccc 0 50%) 0 0 / 8px 8px;
+}
+.knob {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.plane .knob {
+  top: auto;
+}
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.swatch {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+.swatch:first-child {
+  margin-right: 6px;
+}
+.swatch[aria-pressed="true"] {
+  outline: 2px solid var(--fg);
+  outline-offset: 1px;
+}
+.fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.hexField,
+.channel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-input);
+  color: var(--fg-3);
+  font-family: var(--mono);
+}
+.hexField input,
+.channel input {
+  width: 64px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--fg);
+  font-family: var(--mono);
+  text-transform: uppercase;
+}
+.channel input {
+  width: 26px;
+}
+.fields button {
+  margin-left: auto;
+}

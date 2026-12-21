@@ -1,0 +1,31 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.label {
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+}
+.input {
+  width: 100%;
+  min-height: 30px;
+  padding: 5px 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--bg-input);
+  outline: 0;
+  user-select: text;
+}
+.input:focus {
+  border-color: var(--accent);
+}
+.mono {
+  font-family: var(--mono);
+  font-size: var(--fs-sm);
+}
+.hint {
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+}

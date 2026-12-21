@@ -1,0 +1,54 @@
+.menu {
+  z-index: 70;
+  min-width: 132px;
+  padding: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  background: var(--bg-elev);
+  box-shadow: var(--shadow);
+  user-select: none;
+}
+.at {
+  position: fixed;
+  /* An open dialog turns pointer events off for everything outside it. */
+  pointer-events: auto;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  min-height: 28px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: var(--r-sm);
+  outline: 0;
+  background: transparent;
+  font-size: var(--fs-sm);
+  text-align: left;
+}
+.item svg {
+  flex: none;
+  width: 13px;
+  height: 13px;
+}
+.item:hover:not(:disabled),
+.item[data-highlighted] {
+  background: var(--bg-active);
+}
+.item:disabled,
+.item[data-disabled] {
+  color: var(--fg-3);
+}
+.danger {
+  color: var(--bad);
+}
+.danger:hover:not(:disabled) {
+  background: var(--bad-soft);
+}
+.item kbd {
+  margin-left: auto;
+  padding-left: var(--sp-4);
+  color: var(--fg-3);
+  font: inherit;
+}

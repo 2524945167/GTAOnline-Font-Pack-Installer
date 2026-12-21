@@ -1,0 +1,55 @@
+.row {
+  display: grid;
+  grid-template-columns: minmax(96px, 30%) 1fr 64px;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: 32px;
+}
+.label {
+  color: var(--fg-2);
+}
+.root {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 20px;
+  touch-action: none;
+}
+.track {
+  position: relative;
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line-strong);
+}
+.range {
+  position: absolute;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.mark {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 10px;
+  margin-left: -1px;
+  border-radius: 1px;
+  background: var(--fg-3);
+}
+.thumb {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+.value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.value small {
+  margin-left: 2px;
+  color: var(--fg-3);
+}

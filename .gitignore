@@ -1,0 +1,8 @@
+/target/
+*.pdb
+/.cargo-home/
+crates/app/gen/
+crates/keymanager/gen/
+crates/app/web/node_modules/
+crates/app/web/dist/
+crates/app/web/tsconfig.tsbuildinfo

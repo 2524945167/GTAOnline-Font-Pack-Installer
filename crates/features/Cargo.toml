@@ -1,0 +1,20 @@
+[package]
+name = "features"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+schemars = { version = "1", features = ["indexmap2"] }
+engine.workspace = true
+fontkit.workspace = true
+thiserror.workspace = true
+rage.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+indexmap = { version = "2", features = ["serde"] }
+regex = "1"
+sha2 = "0.10"

@@ -1,0 +1,8 @@
+{
+  "groups": [
+    {"id": "fire", "name": "射击和弹药"}
+  ],
+  "fields": [
+    {"id": "AmmoMax", "group": "fire", "name": "备弹数量", "tip": "身上最多能带多少发，弹匣里的也算，只能是整数。弹匣容量保持原版。", "common": true, "whole": true, "min": 1, "max": 9999, "step": 10}
+  ]
+}

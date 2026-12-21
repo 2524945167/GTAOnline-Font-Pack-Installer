@@ -1,0 +1,182 @@
+.json {
+  width: 100%;
+  padding: var(--sp-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  background: var(--bg-input);
+  font-family: var(--mono);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  outline: 0;
+  user-select: text;
+}
+.json:focus {
+  border-color: var(--accent);
+}
+.error {
+  margin-top: 4px;
+  font-size: var(--fs-xs);
+  color: var(--bad);
+}
+.form :global(fieldset) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.form :global(fieldset fieldset) {
+  margin-top: var(--sp-2);
+  padding: var(--sp-2) 0 var(--sp-2) var(--sp-3);
+  border-left: 2px solid var(--line);
+}
+.form :global(legend) {
+  padding: 0;
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+.form :global(.rjsf-field) + :global(.rjsf-field),
+.form :global(.rjsf-field) + .entry {
+  margin-top: var(--sp-3);
+}
+.form :global(.control-label) {
+  display: block;
+  margin-bottom: 3px;
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+}
+.form :global(.field-description),
+.form :global(.help-block) {
+  margin: 0 0 4px;
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+}
+.form :global(input:not([type="checkbox"]):not([type="radio"])),
+.form :global(textarea) {
+  width: 100%;
+  min-height: 28px;
+  padding: 4px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--bg-input);
+  outline: 0;
+  user-select: text;
+}
+.form :global(input:focus),
+.form :global(textarea:focus) {
+  border-color: var(--accent);
+}
+.form :global(.checkbox) label {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.item {
+  display: flex;
+  gap: var(--sp-2);
+  align-items: flex-start;
+  margin-bottom: var(--sp-2);
+}
+.index {
+  min-width: 16px;
+  line-height: 30px;
+  text-align: right;
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+}
+.itemValue {
+  flex: 1;
+  min-width: 0;
+}
+.tools {
+  display: flex;
+  gap: 2px;
+  padding-top: 2px;
+}
+.color {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.form :global(button.btn) {
+  min-width: 26px;
+  height: 26px;
+  padding: 0 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--bg-elev);
+  color: var(--fg-2);
+}
+.form :global(button.btn:hover) {
+  background: var(--bg-active);
+  color: var(--fg);
+}
+.form :global(.text-danger),
+.form :global(.error-detail) {
+  color: var(--bad);
+  font-size: var(--fs-xs);
+  padding-left: 0;
+  list-style: none;
+}
+.icon,
+.add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 26px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  background: transparent;
+  color: var(--fg-2);
+}
+.icon {
+  width: 26px;
+}
+.add {
+  padding: 0 10px;
+}
+.icon:hover,
+.add:hover {
+  color: var(--fg);
+  background: var(--bg-active);
+}
+.icon:disabled {
+  opacity: 0.35;
+}
+.entry {
+  margin-bottom: var(--sp-3);
+}
+.key {
+  display: block;
+  margin-bottom: 3px;
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+}
+.keyRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.keyRow input {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--mono);
+}
+.form .keyRow .unnamed {
+  border-color: var(--bad);
+}
+.value {
+  margin-top: var(--sp-2);
+  padding-left: var(--sp-3);
+  border-left: 2px solid var(--line);
+}
+.form .value > div > :global(fieldset),
+.form .value > :global(fieldset) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.source {
+  width: auto;
+}

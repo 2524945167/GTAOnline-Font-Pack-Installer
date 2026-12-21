@@ -1,0 +1,13 @@
+/* The game draws its HUD over the world, so the stage stays dark in both themes. */
+.stage {
+  height: 200px;
+  margin-bottom: var(--sp-4);
+  overflow: hidden;
+  border-radius: var(--r);
+  background: #3a3c40;
+}
+.stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

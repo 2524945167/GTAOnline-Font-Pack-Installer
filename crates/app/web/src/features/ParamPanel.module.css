@@ -1,0 +1,53 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r);
+  background: var(--bg-input);
+  border: 1px solid var(--line);
+}
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 32px;
+  color: var(--fg-2);
+}
+.more {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+}
+.more:hover {
+  color: var(--fg);
+}
+.more svg {
+  width: 13px;
+  height: 13px;
+  transition: transform var(--t);
+}
+.more[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.color {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 32px;
+  color: var(--fg-2);
+}
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px 0;
+  color: var(--fg-2);
+}

@@ -1,0 +1,19 @@
+.tip {
+  position: fixed;
+  z-index: 80;
+  max-width: 320px;
+  padding: 5px 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--bg-elev);
+  box-shadow: var(--shadow);
+  font-size: var(--fs-sm);
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  animation: show var(--t-fast) var(--ease);
+}
+@keyframes show {
+  from {
+    opacity: 0;
+  }
+}

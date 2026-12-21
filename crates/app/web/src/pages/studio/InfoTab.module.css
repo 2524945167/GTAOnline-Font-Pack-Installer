@@ -1,0 +1,40 @@
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+.group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.group legend {
+  margin-bottom: var(--sp-2);
+  padding: 0;
+  font-weight: 600;
+}
+.langs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-2) var(--sp-3);
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+}
+.hint {
+  margin-bottom: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+}
+.select {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.select > span {
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+}

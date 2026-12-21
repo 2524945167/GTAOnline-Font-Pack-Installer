@@ -1,0 +1,41 @@
+.hint {
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 2px var(--sp-2);
+}
+.kit {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-height: 30px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--fg-2);
+  text-align: left;
+}
+.kit:hover {
+  background: var(--bg-hover);
+  color: var(--fg);
+}
+.kit small {
+  flex: none;
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+}
+.kit em {
+  flex: none;
+  margin-left: auto;
+  font-style: normal;
+  font-size: var(--fs-sm);
+  color: var(--ok);
+}
+.name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

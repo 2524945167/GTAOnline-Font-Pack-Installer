@@ -1,0 +1,86 @@
+:root {
+  --font: "Segoe UI Variable Text", "Segoe UI", "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+  --mono: "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  --r-sm: 5px;
+  --r: 7px;
+  --r-lg: 10px;
+
+  --titlebar-h: 40px;
+  --sidebar-w: 216px;
+  --content-w: 760px;
+
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --t-fast: 120ms;
+  --t: 180ms;
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-app: #0f1012;
+  --bg-side: #131417;
+  --bg-panel: #17181c;
+  --bg-elev: #1e1f24;
+  --bg-input: #121316;
+  --bg-hover: rgba(255, 255, 255, 0.045);
+  --bg-active: rgba(255, 255, 255, 0.08);
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.13);
+  --fg: #ececef;
+  --fg-2: #a2a5ad;
+  --fg-3: #6c6f78;
+  --accent: #5b8cff;
+  --accent-hover: #6f9aff;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(91, 140, 255, 0.14);
+  --ok: #3dd68c;
+  --ok-soft: rgba(61, 214, 140, 0.12);
+  --warn: #f0b44c;
+  --warn-soft: rgba(240, 180, 76, 0.12);
+  --bad: #f2555a;
+  --bad-soft: rgba(242, 85, 90, 0.12);
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-app: #f5f5f6;
+  --bg-side: #eeeef0;
+  --bg-panel: #ffffff;
+  --bg-elev: #ffffff;
+  --bg-input: #f7f7f8;
+  --bg-hover: rgba(0, 0, 0, 0.04);
+  --bg-active: rgba(0, 0, 0, 0.07);
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --fg: #17181b;
+  --fg-2: #5b5e66;
+  --fg-3: #8b8e97;
+  --accent: #2f6bff;
+  --accent-hover: #4a7dff;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(47, 107, 255, 0.1);
+  --ok: #1f9d63;
+  --ok-soft: rgba(31, 157, 99, 0.1);
+  --warn: #b7791f;
+  --warn-soft: rgba(183, 121, 31, 0.1);
+  --bad: #d63c42;
+  --bad-soft: rgba(214, 60, 66, 0.1);
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.06);
+}

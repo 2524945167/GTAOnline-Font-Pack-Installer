@@ -1,0 +1,88 @@
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  align-items: stretch;
+}
+.tab > button:last-of-type {
+  align-self: flex-start;
+}
+.empty {
+  color: var(--fg-3);
+}
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--bg-panel);
+}
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+}
+.toggle {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+.toggle svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--fg-3);
+  transition: transform var(--t);
+}
+.toggle[aria-expanded="false"] svg {
+  transform: rotate(-90deg);
+}
+.toggle code {
+  font-family: var(--mono);
+  font-weight: 600;
+}
+.toggle span {
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.cardBody {
+  padding: var(--sp-2) var(--sp-4) var(--sp-4);
+  border-top: 1px solid var(--line);
+}
+.search {
+  margin-bottom: var(--sp-2);
+}
+.catalog {
+  display: flex;
+  flex-direction: column;
+  max-height: 380px;
+  overflow: auto;
+}
+.op {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: var(--sp-3);
+  padding: 7px 8px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  text-align: left;
+}
+.op:hover {
+  background: var(--bg-hover);
+}
+.op code {
+  font-family: var(--mono);
+}
+.op span {
+  color: var(--fg-2);
+  font-size: var(--fs-sm);
+}

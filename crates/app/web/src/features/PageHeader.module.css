@@ -1,0 +1,30 @@
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-5);
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  color: var(--accent);
+}
+.icon svg {
+  width: 18px;
+  height: 18px;
+}
+.head h1 {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.head p {
+  margin-top: 2px;
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+}

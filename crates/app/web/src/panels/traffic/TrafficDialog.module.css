@@ -1,0 +1,28 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: min(620px, calc(100vh - 220px));
+  min-height: 320px;
+}
+.titleRow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+}
+.titleText {
+  line-height: 1.25;
+}
+.backBtn {
+  margin-left: -6px;
+  padding: 0 5px;
+}
+.sub {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.num {
+  font-family: var(--mono);
+  font-weight: 600;
+  color: var(--fg);
+}

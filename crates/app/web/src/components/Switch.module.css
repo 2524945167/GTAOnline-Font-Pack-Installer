@@ -1,0 +1,31 @@
+.root {
+  flex: none;
+  width: 32px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 9px;
+  background: var(--line-strong);
+  position: relative;
+  transition: background var(--t);
+}
+.root[data-state="checked"] {
+  background: var(--accent);
+}
+.root:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.thumb {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  transform: translateX(2px);
+  transition: transform var(--t) var(--ease);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+.thumb[data-state="checked"] {
+  transform: translateX(16px);
+}

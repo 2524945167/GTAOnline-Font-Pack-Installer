@@ -1,0 +1,58 @@
+{
+  "classes": [
+    {
+      "id": "police",
+      "name": {
+        "zh_CN": "警车",
+        "en": "Police cars",
+        "jp": "パトカー",
+        "ko": "경찰차"
+      },
+      "dispatchSets": [
+        "POLICE_CAR",
+        "POLICE_ROAD_BLOCK_CARS"
+      ],
+      "sceneSets": [
+        "police",
+        "police_car",
+        "police_car_country",
+        "police_ranger"
+      ],
+      "populationGroups": [
+        "0x6c99183",
+        "0xd819e32c",
+        "0xe3cc4356",
+        "0x237fdce4"
+      ],
+      "include": [
+        "policeold1"
+      ],
+      "exclude": [
+        "crusader",
+        "policeb",
+        "policet"
+      ]
+    }
+  ],
+  "extraSceneSets": [
+    "no_smoking_vehicles"
+  ],
+  "legacySelection": {
+    "models": [
+      "police",
+      "police2",
+      "police3"
+    ],
+    "defaults": [
+      "police",
+      "police2",
+      "police3",
+      "police4",
+      "policeold1",
+      "policeold2",
+      "pranger",
+      "sheriff"
+    ],
+    "explicitToken": "dispatch_v2"
+  }
+}

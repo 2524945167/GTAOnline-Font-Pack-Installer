@@ -1,0 +1,44 @@
+.box {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  padding: 0 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: var(--bg-input);
+  color: var(--fg-3);
+  cursor: text;
+}
+.box:focus-within {
+  border-color: var(--accent);
+}
+.box svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+.box input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--fg);
+}
+.clear {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin-right: -4px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--fg-3);
+}
+.clear:hover {
+  background: var(--bg-active);
+  color: var(--fg);
+}

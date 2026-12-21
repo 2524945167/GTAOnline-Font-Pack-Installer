@@ -1,0 +1,40 @@
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width var(--t);
+}
+.nums {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+}
+.notes {
+  max-height: 240px;
+  margin: var(--sp-3) 0 0;
+  padding-left: 20px;
+  overflow: auto;
+  line-height: 1.7;
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+}
+.error {
+  margin: 0;
+  padding: var(--sp-3);
+  border-radius: var(--r);
+  background: var(--bad-soft);
+  font-size: var(--fs-sm);
+}

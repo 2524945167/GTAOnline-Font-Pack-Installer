@@ -1,0 +1,60 @@
+.editor {
+  min-width: 0;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-3);
+}
+.title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.title h2 {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.title code {
+  font-family: var(--mono);
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+}
+.dirty {
+  font-size: var(--fs-xs);
+  color: var(--warn);
+}
+.actions {
+  display: flex;
+  gap: 6px;
+}
+.problems {
+  margin: 0 0 var(--sp-3);
+  padding: var(--sp-2) var(--sp-3) var(--sp-2) 28px;
+  border-radius: var(--r);
+  background: var(--warn-soft);
+  font-size: var(--fs-sm);
+}
+.body {
+  padding-top: var(--sp-4);
+}
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-3);
+  border-radius: var(--r);
+  background: var(--bg-input);
+}
+.option p {
+  margin-top: 2px;
+  font-size: var(--fs-sm);
+  color: var(--fg-3);
+}

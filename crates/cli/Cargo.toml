@@ -1,0 +1,20 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+devtools.workspace = true
+install.workspace = true
+update.workspace = true
+features.workspace = true
+engine.workspace = true
+serde_json.workspace = true
+
+[[bin]]
+name = "rust-cli"
+path = "src/main.rs"

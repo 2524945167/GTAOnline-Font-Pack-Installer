@@ -1,0 +1,1207 @@
+{
+"所选组件已是最新安装状态": [
+"The selected components are already installed",
+"選択したコンポーネントはインストール済みです",
+"선택한 구성 요소가 이미 설치되어 있습니다"
+],
+"组件与设置一致，已跳过合成。": [
+"The installed settings match. Rebuilding was skipped.",
+"インストール済みの設定と一致するため、再構築をスキップしました。",
+"설치된 설정이 일치하여 재구성을 건너뛰었습니다."
+],
+"导航": [
+"Navigation",
+"ナビゲーション",
+"내비게이션"
+],
+"概览": [
+"Overview",
+"概要",
+"개요"
+],
+"导入 kit": [
+"Import Kit",
+"kitをインポート",
+"kit 가져오기"
+],
+"更多": [
+"More",
+"その他",
+"더 보기"
+],
+"搜索功能": [
+"Search features",
+"機能を検索",
+"기능 검색"
+],
+"搜索结果": [
+"Search Results",
+"検索結果",
+"검색 결과"
+],
+"游戏目录": [
+"Game Folder",
+"ゲームフォルダー",
+"게임 폴더"
+],
+"未找到游戏目录": [
+"Game folder not found",
+"ゲームフォルダーが見つかりません",
+"게임 폴더를 찾을 수 없습니다"
+],
+"请指定 GTA5_Enhanced.exe 所在的文件夹": [
+"Select the folder containing GTA5_Enhanced.exe.",
+"GTA5_Enhanced.exeがあるフォルダーを選択してください。",
+"GTA5_Enhanced.exe가 있는 폴더를 선택해 주세요."
+],
+"更改…": [
+"Change…",
+"変更…",
+"변경…"
+],
+"选择…": [
+"Select…",
+"選択…",
+"선택…"
+],
+"游戏版本": [
+"Game Version",
+"ゲームバージョン",
+"게임 버전"
+],
+"游戏正在运行": [
+"Game is running",
+"ゲームが起動中です",
+"게임 실행 중"
+],
+"安装或还原前，请先关闭游戏和 Rockstar 启动器": [
+"Close the game and Rockstar Launcher before installing or restoring.",
+"インストールや復元の前にゲームとRockstar Launcherを終了してください。",
+"설치 또는 복원 전에 게임과 Rockstar Launcher를 종료해 주세요."
+],
+"重新检测": [
+"Check Again",
+"再確認",
+"다시 확인"
+],
+"内置密钥": [
+"Embedded Keys",
+"内蔵キー",
+"내장 키"
+],
+"已从主程序读取到内存": [
+"Loaded from the executable into memory",
+"実行ファイルからメモリに読み込み済み",
+"실행 파일에서 메모리로 읽음"
+],
+"密钥数据不可用": [
+"Key data unavailable",
+"キーデータを利用できません",
+"키 데이터를 사용할 수 없습니다"
+],
+"原版备份": [
+"Vanilla Backup",
+"オリジナルのバックアップ",
+"기본 파일 백업"
+],
+"首次安装时会自动备份原版文件": [
+"Original files are backed up automatically on first install.",
+"初回インストール時に元のファイルを自動バックアップします。",
+"처음 설치할 때 기본 파일을 자동으로 백업합니다."
+],
+"程序语言": [
+"Installer Language",
+"インストーラーの言語",
+"설치 프로그램 언어"
+],
+"切换后立即生效并自动保存": [
+"Applies immediately and saves automatically",
+"すぐに反映され、自動保存されます",
+"즉시 적용되고 자동 저장됩니다"
+],
+"游戏目前是原版，将从原版合成": [
+"Game is vanilla; a new build will use the original files.",
+"ゲームはオリジナルです。元のファイルから構築します。",
+"게임은 기본 상태입니다. 기본 파일로 새로 구성합니다."
+],
+"将用原版文件重新合成": [
+"Rebuild from original files",
+"元のファイルから再構築します",
+"기본 파일로 다시 구성합니다"
+],
+"与当前安装相同": [
+"Matches the current installation",
+"現在のインストールと同じです",
+"현재 설치와 동일합니다"
+],
+"重新安装": [
+"Reinstall",
+"再インストール",
+"다시 설치"
+],
+"安装": [
+"Install",
+"インストール",
+"설치"
+],
+"正在安装…": [
+"Installing…",
+"インストール中…",
+"설치 중…"
+],
+"正在安装": [
+"Installing",
+"インストール中",
+"설치 중"
+],
+"安装完成": [
+"Installation Complete",
+"インストール完了",
+"설치 완료"
+],
+"安装失败": [
+"Installation Failed",
+"インストール失敗",
+"설치 실패"
+],
+"合成完成": [
+"Build Complete",
+"構築完了",
+"구성 완료"
+],
+"正在还原原版": [
+"Restoring Vanilla Files",
+"オリジナルを復元中",
+"기본 파일 복원 중"
+],
+"正在还原…": [
+"Restoring…",
+"復元中…",
+"복원 중…"
+],
+"已还原为原版": [
+"Vanilla Files Restored",
+"オリジナルに復元済み",
+"기본 파일 복원 완료"
+],
+"还原失败": [
+"Restore Failed",
+"復元失敗",
+"복원 실패"
+],
+"导入失败": [
+"Import Failed",
+"インポート失敗",
+"가져오기 실패"
+],
+"正在导入…": [
+"Importing…",
+"インポート中…",
+"가져오는 중…"
+],
+"打开游戏目录": [
+"Open Game Folder",
+"ゲームフォルダーを開く",
+"게임 폴더 열기"
+],
+"还原原版…": [
+"Restore Vanilla…",
+"オリジナルに復元…",
+"기본 파일 복원…"
+],
+"游戏已经是原版": [
+"Game is already vanilla",
+"既にオリジナルです",
+"게임이 이미 기본 상태입니다"
+],
+"还没有原版备份": [
+"No vanilla backup yet",
+"バックアップがありません",
+"기본 파일 백업이 없습니다"
+],
+"还没有安装任何功能": [
+"No features installed yet",
+"機能はまだインストールされていません",
+"설치된 기능이 없습니다"
+],
+"未找到游戏": [
+"Game not found",
+"ゲームが見つかりません",
+"게임을 찾을 수 없습니다"
+],
+"游戏文件被其他工具改过": [
+"Game files were modified by another tool",
+"別のツールで変更されたゲームファイルです",
+"다른 도구로 수정된 게임 파일입니다"
+],
+"不是本安装器安装的，识别不出具体功能。安装时会用原版文件重新合成": [
+"Unknown modifications; installation rebuilds from the original files.",
+"変更内容を特定できません。インストール時は元のファイルから再構築します。",
+"수정 내용을 식별할 수 없습니다. 설치 시 기본 파일로 다시 구성합니다."
+],
+"只能选择一项。": [
+"Select only one option.",
+"1つだけ選択できます。",
+"하나만 선택할 수 있습니다."
+],
+"已安装": [
+"Installed",
+"インストール済み",
+"설치됨"
+],
+"有新版本": [
+"Update Available",
+"更新あり",
+"업데이트 있음"
+],
+"外部包": [
+"External Package",
+"外部パッケージ",
+"외부 패키지"
+],
+"默认": [
+"Default",
+"既定",
+"기본값"
+],
+"恢复默认": [
+"Reset to Default",
+"既定に戻す",
+"기본값 복원"
+],
+"颜色": [
+"Color",
+"色",
+"색상"
+],
+"更多参数": [
+"More Options",
+"詳細設定",
+"추가 옵션"
+],
+"高级参数": [
+"Advanced Options",
+"詳細パラメーター",
+"고급 옵션"
+],
+"玩法": [
+"Gameplay",
+"ゲームプレイ",
+"게임 플레이"
+],
+"界面": [
+"Interface",
+"インターフェース",
+"인터페이스"
+],
+"基础": [
+"Base",
+"基本",
+"기본"
+],
+"其他": [
+"Other",
+"その他",
+"기타"
+],
+"单选": [
+"Single Choice",
+"単一選択",
+"단일 선택"
+],
+"关闭": [
+"Close",
+"閉じる",
+"닫기"
+],
+"取消": [
+"Cancel",
+"キャンセル",
+"취소"
+],
+"完成": [
+"Done",
+"完了",
+"완료"
+],
+"好": [
+"OK",
+"OK",
+"확인"
+],
+"拷贝错误信息": [
+"Copy Error Details",
+"エラー情報をコピー",
+"오류 정보 복사"
+],
+"显示": [
+"Show",
+"表示",
+"표시"
+],
+"隐藏": [
+"Hide",
+"非表示",
+"숨기기"
+],
+"详细信息": [
+"Details",
+"詳細情報",
+"세부 정보"
+],
+"选择文件…": [
+"Choose File…",
+"ファイルを選択…",
+"파일 선택…"
+],
+"文件关联": [
+"File Association",
+"ファイルの関連付け",
+"파일 연결"
+],
+"双击 .gtakit 文件时用本安装器打开": [
+"Open .gtakit files with this installer",
+".gtakitをこのインストーラーで開く",
+".gtakit 파일을 이 설치 프로그램으로 열기"
+],
+"只对当前 Windows 用户生效，随时可以关闭": [
+"Applies only to the current Windows user; can be disabled anytime.",
+"現在のWindowsユーザーにのみ適用され、いつでも無効にできます。",
+"현재 Windows 사용자에게만 적용되며 언제든 끌 수 있습니다."
+],
+"从安装器程序运行时可用": [
+"Available when launched from the installer",
+"インストーラーから起動した際に利用できます",
+"설치 프로그램에서 실행할 때 사용할 수 있습니다"
+],
+"把 .gtakit 文件拖到这里": [
+"Drop a .gtakit file here",
+".gtakitファイルをここにドロップ",
+"여기에 .gtakit 파일을 놓으세요"
+],
+"也可以拖到窗口的任意位置，导入前会先显示内容": [
+"Or drop anywhere in the window; a preview is shown before import.",
+"ウィンドウのどこにでもドロップできます。インポート前に内容を確認できます。",
+"창의 아무 곳에나 놓아도 됩니다. 가져오기 전에 내용을 표시합니다."
+],
+"新功能和更新以 .gtakit 单文件发布": [
+"Features and updates are distributed as .gtakit files.",
+"新機能と更新は.gtakitファイルで配布されます。",
+"새 기능과 업데이트는 .gtakit 파일로 배포됩니다."
+],
+"在资源管理器中打开 kits 文件夹": [
+"Open the kits folder in Explorer",
+"エクスプローラーでkitsフォルダーを開く",
+"탐색기에서 kits 폴더 열기"
+],
+"在资源管理器中打开目录": [
+"Open Folder in Explorer",
+"エクスプローラーでフォルダーを開く",
+"탐색기에서 폴더 열기"
+],
+"已打开组件文件夹": [
+"Opened the kit folder",
+"コンポーネントのフォルダーを開きました",
+"구성 요소 폴더를 열었습니다"
+],
+"已打开 kits 目录": [
+"Opened the kits folder",
+"kits フォルダーを開きました",
+"kits 폴더를 열었습니다"
+],
+"打开组件文件夹": [
+"Open Kit Folder",
+"コンポーネントのフォルダーを開く",
+"구성 요소 폴더 열기"
+],
+"松开即可导入 kit": [
+"Release to Import Kit",
+"離してkitをインポート",
+"놓으면 kit 가져오기"
+],
+"安装器后台已退出，请关闭这个窗口后重新打开安装器": [
+"The backend has stopped. Close this window and reopen the installer.",
+"バックエンドが終了しました。ウィンドウを閉じてインストーラーを起動し直してください。",
+"백엔드가 종료되었습니다. 창을 닫고 설치 프로그램을 다시 실행해 주세요."
+],
+"请不要关闭窗口，也不要启动游戏": [
+"Do not close this window or launch the game.",
+"ウィンドウを閉じたりゲームを起動したりしないでください。",
+"창을 닫거나 게임을 실행하지 마세요."
+],
+"请不要关闭窗口": [
+"Do not close this window.",
+"ウィンドウを閉じないでください。",
+"창을 닫지 마세요."
+],
+"可以启动游戏了。想改选项时再打开安装器即可": [
+"You can launch the game. Reopen the installer to change options.",
+"ゲームを起動できます。設定を変える場合はインストーラーを開いてください。",
+"게임을 실행할 수 있습니다. 옵션을 바꾸려면 설치 프로그램을 다시 여세요."
+],
+"游戏文件没有改动。": [
+"Game files were not changed.",
+"ゲームファイルは変更されていません。",
+"게임 파일은 변경되지 않았습니다."
+],
+"游戏文件没有改动": [
+"Game files were not changed",
+"ゲームファイルは変更されていません",
+"게임 파일은 변경되지 않았습니다"
+],
+"GTA5 中文字体包": [
+"GTA5 Chinese Font Pack",
+"GTA5 中国語フォントパック",
+"GTA5 중국어 글꼴 팩"
+],
+"分区": [
+"Sections",
+"セクション",
+"섹션"
+],
+"正在核对…": [
+"Verifying…",
+"確認中…",
+"확인 중…"
+],
+"已有的 kit": [
+"Available Kits",
+"登録済みのkit",
+"등록된 kit"
+],
+"还原原版？": [
+"Restore Vanilla Files?",
+"オリジナルに復元しますか？",
+"기본 파일로 복원할까요?"
+],
+"请先关闭游戏": [
+"Close the game first",
+"先にゲームを終了してください",
+"먼저 게임을 종료해 주세요"
+],
+"请先选择游戏目录": [
+"Select the game folder first",
+"先にゲームフォルダーを選択してください",
+"먼저 게임 폴더를 선택해 주세요"
+],
+"十六进制": [
+"Hexadecimal",
+"16進数",
+"16진수"
+],
+"色相": [
+"Hue",
+"色相",
+"색조"
+],
+"饱和度和亮度": [
+"Saturation and Brightness",
+"彩度と明度",
+"채도 및 밝기"
+],
+"红": [
+"Red",
+"赤",
+"빨강"
+],
+"橙": [
+"Orange",
+"オレンジ",
+"주황"
+],
+"金": [
+"Gold",
+"金",
+"금색"
+],
+"绿": [
+"Green",
+"緑",
+"초록"
+],
+"天蓝": [
+"Sky Blue",
+"空色",
+"하늘색"
+],
+"线上蓝": [
+"Online Blue",
+"オンラインブルー",
+"온라인 파랑"
+],
+"靛蓝": [
+"Indigo",
+"藍色",
+"남색"
+],
+"紫": [
+"Purple",
+"紫",
+"보라"
+],
+"粉": [
+"Pink",
+"ピンク",
+"분홍"
+],
+"白": [
+"White",
+"白",
+"흰색"
+],
+"原版": [
+"Vanilla",
+"オリジナル",
+"기본"
+],
+"画面风格": [
+"Visual Style",
+"画面スタイル",
+"화면 스타일"
+],
+"画面微调": [
+"Visual Tweaks",
+"画面の微調整",
+"화면 세부 조정"
+],
+"材质": [
+"Textures",
+"テクスチャ",
+"텍스처"
+],
+"车流": [
+"Traffic",
+"交通",
+"교통"
+],
+"字体": [
+"Fonts",
+"フォント",
+"글꼴"
+],
+"跟随系统": [
+"System Default",
+"システムに合わせる",
+"시스템 설정 따르기"
+],
+"检查更新": [
+"Check for Updates",
+"アップデートを確認",
+"업데이트 확인"
+],
+"正在检查更新…": [
+"Checking for Updates…",
+"アップデートを確認中…",
+"업데이트 확인 중…"
+],
+"新版本 {0}": [
+"New {0}",
+"新バージョン {0}",
+"새 버전 {0}"
+],
+"正在下载 {0}%": [
+"Downloading {0}%",
+"ダウンロード中 {0}%",
+"다운로드 중 {0}%"
+],
+"重启以更新": [
+"Restart to Update",
+"再起動して更新",
+"다시 시작하여 업데이트"
+],
+"有新版本可用": [
+"A New Version Is Available",
+"新しいバージョンがあります",
+"새 버전을 사용할 수 있습니다"
+],
+"Rust {0} 已发布": [
+"Rust {0} Is Available",
+"Rust {0} が公開されました",
+"Rust {0} 출시"
+],
+"下载 {0}，更新完成后自动重启": [
+"{0} download · restarts automatically",
+"ダウンロード {0}・更新後に自動で再起動",
+"{0} 다운로드 · 완료 후 자동으로 다시 시작"
+],
+"文件已是最新，只需重启": [
+"Files are current, just restart",
+"ファイルは最新です。再起動のみ",
+"파일이 최신입니다. 다시 시작만 하면 됩니다"
+],
+"正在下载 Rust {0}": [
+"Downloading Rust {0}",
+"Rust {0} をダウンロード中",
+"Rust {0} 다운로드 중"
+],
+"Rust {0} 已准备好": [
+"Rust {0} Is Ready",
+"Rust {0} の準備ができました",
+"Rust {0} 준비 완료"
+],
+"重启安装器即可完成更新": [
+"Restart the installer to finish",
+"インストーラーを再起動すると完了します",
+"설치 프로그램을 다시 시작하면 완료됩니다"
+],
+"查看": [
+"View",
+"表示",
+"보기"
+],
+"稍后": [
+"Later",
+"後で",
+"나중에"
+],
+"立即更新": [
+"Update Now",
+"今すぐ更新",
+"지금 업데이트"
+],
+"后台下载": [
+"Hide",
+"バックグラウンドで続行",
+"백그라운드에서 계속"
+],
+"重启并更新": [
+"Restart & Update",
+"再起動して更新",
+"다시 시작하여 업데이트"
+],
+"重试": [
+"Try Again",
+"再試行",
+"다시 시도"
+],
+"更新内容": [
+"What's New",
+"更新内容",
+"새로운 기능"
+],
+"这个版本没有附带说明。": [
+"No release notes for this version.",
+"このバージョンにはリリースノートがありません。",
+"이 버전에는 릴리스 노트가 없습니다."
+],
+"下载": [
+"Download",
+"ダウンロード",
+"다운로드"
+],
+"文件": [
+"Files",
+"ファイル",
+"파일"
+],
+"发布": [
+"Released",
+"公開",
+"출시"
+],
+"无需下载": [
+"Nothing to download",
+"ダウンロード不要",
+"다운로드 없음"
+],
+"正在下载更新": [
+"Downloading Update",
+"アップデートをダウンロード中",
+"업데이트 다운로드 중"
+],
+"关闭此窗口不会中断下载": [
+"Closing this sheet won't stop the download",
+"このシートを閉じてもダウンロードは続きます",
+"이 창을 닫아도 다운로드는 계속됩니다"
+],
+"剩余约 {0}": [
+"About {0} left",
+"残り約 {0}",
+"약 {0} 남음"
+],
+"更新已下载": [
+"Update Downloaded",
+"アップデートの準備ができました",
+"업데이트 다운로드 완료"
+],
+"安装器会关闭，并以新版本自动重新打开。游戏文件不会改动。": [
+"The installer will close and reopen with the new version. Game files are not touched.",
+"インストーラーを閉じ、新しいバージョンで自動的に開き直します。ゲームファイルは変更されません。",
+"설치 프로그램이 닫히고 새 버전으로 다시 열립니다. 게임 파일은 변경되지 않습니다."
+],
+"正在安装更新…": [
+"Installing Update…",
+"アップデートをインストール中…",
+"업데이트 설치 중…"
+],
+"正在重试…": [
+"Retrying…",
+"再試行しています…",
+"다시 시도하는 중…"
+],
+"正在重启…": [
+"Restarting…",
+"再起動しています…",
+"다시 시작하는 중…"
+],
+"新版本马上就会打开": [
+"The new version will open in a moment",
+"まもなく新しいバージョンが開きます",
+"잠시 후 새 버전이 열립니다"
+],
+"文件已更新，请手动重新打开安装器": [
+"Files updated. Please reopen the installer.",
+"ファイルを更新しました。インストーラーを開き直してください。",
+"파일이 업데이트되었습니다. 설치 프로그램을 다시 여세요."
+],
+"已是最新版本": [
+"You're Up to Date",
+"最新バージョンです",
+"최신 버전입니다"
+],
+"Rust {0} 是目前的最新版本": [
+"Rust {0} is the latest version",
+"Rust {0} が最新バージョンです",
+"Rust {0}이(가) 최신 버전입니다"
+],
+"无法检查更新": [
+"Couldn't Check for Updates",
+"アップデートを確認できません",
+"업데이트를 확인할 수 없습니다"
+],
+"下载更新失败": [
+"Download Failed",
+"ダウンロードに失敗しました",
+"다운로드 실패"
+],
+"请检查网络或代理后重试": [
+"Check your network or proxy and try again",
+"ネットワークまたはプロキシを確認して再試行してください",
+"네트워크 또는 프록시를 확인한 후 다시 시도하세요"
+],
+"安装任务完成后才能更新": [
+"Finish the current task before updating",
+"現在の処理が終わってから更新できます",
+"현재 작업이 끝난 후 업데이트할 수 있습니다"
+],
+"在 GitHub 查看": [
+"View on GitHub",
+"GitHub で見る",
+"GitHub에서 보기"
+],
+"上次检查 {0}": [
+"Last checked {0}",
+"最終確認 {0}",
+"마지막 확인 {0}"
+],
+"ArrowDown": [
+"ArrowUp",
+"ArrowLeft",
+"ArrowRight"
+],
+"主色": [
+"副色",
+"珠光",
+"轮毂"
+],
+"返回": [
+"Back",
+"戻る",
+"뒤로"
+],
+"这辆车没有选中，外观不会生效": [
+"This vehicle isn't selected, so its appearance won't apply",
+"この車両は選択されていないため、外観は反映されません",
+"이 차량은 선택되지 않아 외관이 적용되지 않습니다"
+],
+"正在读取外观数据…": [
+"Loading appearance data…",
+"外観データを読み込み中…",
+"외관 데이터를 불러오는 중…"
+],
+"这辆车不能改外观": [
+"This vehicle's appearance can't be changed",
+"この車両の外観は変更できません",
+"이 차량은 외관을 바꿀 수 없습니다"
+],
+"恢复原版": [
+"Restore Original",
+"オリジナルに戻す",
+"원래대로"
+],
+"颜色组": [
+"Color Sets",
+"カラーセット",
+"색상 세트"
+],
+"刷车时随机挑一组": [
+"One set is picked at random when the vehicle spawns",
+"出現時にランダムで 1 セット選ばれます",
+"차량이 나타날 때 무작위로 한 세트를 고릅니다"
+],
+"副色": [
+"Secondary",
+"セカンダリ",
+"보조"
+],
+"珠光": [
+"Pearlescent",
+"パール",
+"펄"
+],
+"轮毂": [
+"Wheels",
+"ホイール",
+"휠"
+],
+"删除": [
+"Delete",
+"削除",
+"삭제"
+],
+"添加颜色组": [
+"Add Color Set",
+"カラーセットを追加",
+"색상 세트 추가"
+],
+"原厂涂装": [
+"Factory Liveries",
+"純正ラッピング",
+"기본 리버리"
+],
+"涂装": [
+"Livery",
+"ラッピング",
+"리버리"
+],
+"车牌样式": [
+"License Plates",
+"ナンバープレート",
+"번호판"
+],
+"金属漆": [
+"Metallic",
+"メタリック",
+"메탈릭"
+],
+"哑光": [
+"Matte",
+"マット",
+"무광"
+],
+"金属": [
+"Metals",
+"メタル",
+"금속"
+],
+"铬": [
+"Chrome",
+"クローム",
+"크롬"
+],
+"按住拖动可批量勾选，右键车辆可设置外观": [
+"Drag to check several vehicles; right-click a vehicle to set its appearance",
+"ドラッグでまとめて選択、右クリックで外観を設定",
+"드래그하면 여러 대를 한 번에 선택하고, 우클릭하면 외관을 설정합니다"
+],
+"外观": [
+"Appearance",
+"外観",
+"외관"
+],
+"辆": [
+"vehicles",
+"台",
+"대"
+],
+"：请选择导入的字体": [
+": pick an imported font",
+"：読み込んだフォントを選んでください",
+": 가져온 글꼴을 선택하세요"
+],
+"计算体积": [
+"Calculate Size",
+"サイズを計算",
+"크기 계산"
+],
+"重新计算": [
+"Recalculate",
+"再計算",
+"다시 계산"
+],
+"可能需要一分钟，期间预览会暂停": [
+"This may take a minute; previews pause meanwhile",
+"1 分ほどかかることがあり、その間プレビューは停止します",
+"1분 정도 걸릴 수 있으며 그동안 미리보기가 멈춥니다"
+],
+"可能需要一分钟，期间预览会暂停；安装时会再次检查": [
+"This may take a minute and pauses previews; installing checks again",
+"1 分ほどかかり、その間プレビューは停止します。インストール時にも確認します",
+"1분 정도 걸리고 그동안 미리보기가 멈춥니다. 설치할 때 다시 확인합니다"
+],
+"预览加载失败": [
+"Preview failed to load",
+"プレビューを読み込めませんでした",
+"미리보기를 불러오지 못했습니다"
+],
+"这辆车有": [
+"This vehicle has",
+"この車両には",
+"이 차량에는"
+],
+"套涂装，在车流里随机出现": [
+"liveries, used at random in traffic",
+"種類のペイントがあり、交通内でランダムに使われます",
+"개의 리버리가 있으며 교통에서 무작위로 쓰입니다"
+],
+"这类派遣将不会出现": [
+"This dispatch type won't appear",
+"この出動タイプは出現しません",
+"이 출동 유형은 나타나지 않습니다"
+],
+"预览语言": [
+"Preview language",
+"プレビュー言語",
+"미리보기 언어"
+],
+"已导入字体": [
+"Imported fonts",
+"読み込んだフォント",
+"가져온 글꼴"
+],
+"导入字体…": [
+"Import Font…",
+"フォントを読み込む…",
+"글꼴 가져오기…"
+],
+"还没有导入字体。支持 TTF / OTF。": [
+"No imported fonts yet. TTF and OTF are supported.",
+"まだフォントを読み込んでいません。TTF / OTF に対応しています。",
+"아직 가져온 글꼴이 없습니다. TTF / OTF를 지원합니다."
+],
+"正在读取自定义字体目录…": [
+"Loading custom font catalog…",
+"カスタムフォントの一覧を読み込み中…",
+"사용자 지정 글꼴 목록을 불러오는 중…"
+],
+"正在计算体积…": [
+"Calculating size…",
+"サイズを計算中…",
+"크기를 계산하는 중…"
+],
+"将生成": [
+"Will generate",
+"生成予定",
+"생성 예정"
+],
+"个文件": [
+"files",
+"ファイル",
+"개 파일"
+],
+"缺字": [
+"Missing",
+"不足文字",
+"누락 글자"
+],
+"个字符回退到": [
+"characters fall back to",
+"文字が次にフォールバック：",
+"글자가 다음으로 대체됨:"
+],
+"先导入或选择一个字体": [
+"Import or pick a font first",
+"先にフォントを読み込むか選んでください",
+"먼저 글꼴을 가져오거나 선택하세요"
+],
+"正在检查自定义字体…": [
+"Checking custom fonts…",
+"カスタムフォントを確認中…",
+"사용자 지정 글꼴을 확인하는 중…"
+],
+"自定义字体": [
+"Custom fonts",
+"カスタムフォント",
+"사용자 지정 글꼴"
+],
+"已导入": [
+"Imported",
+"読み込みました：",
+"가져옴:"
+],
+"缺少所需的原版或字体文件": [
+"The required original or font files are missing",
+"必要な元ファイルまたはフォントファイルがありません",
+"필요한 원본 또는 글꼴 파일이 없습니다"
+],
+"请选择导入的字体": [
+"pick an imported font",
+"読み込んだフォントを選んでください",
+"가져온 글꼴을 선택하세요"
+],
+"导入的字体": [
+"Imported font",
+"読み込んだフォント",
+"가져온 글꼴"
+],
+"字体文件已丢失，请重新导入": [
+"The font file is missing. Import it again.",
+"フォントファイルが見つかりません。もう一度読み込んでください。",
+"글꼴 파일이 없습니다. 다시 가져오세요."
+],
+"样本字符齐全": [
+"All sample characters present",
+"サンプル文字はすべてあります",
+"샘플 글자가 모두 있습니다"
+],
+"确认删除": [
+"Confirm Delete",
+"削除を確定",
+"삭제 확인"
+],
+"已删除导入的字体": [
+"Imported font deleted",
+"読み込んだフォントを削除しました",
+"가져온 글꼴을 삭제했습니다"
+],
+"这些位置正在使用这个字体，请先改成其他来源：": [
+"These positions use this font. Switch them to another source first: ",
+"次の項目がこのフォントを使用しています。先に別のソースに変更してください：",
+"다음 항목이 이 글꼴을 사용 중입니다. 먼저 다른 소스로 바꾸세요: "
+],
+"只能导入 .gtakit 文件": [
+"Only .gtakit files can be imported",
+".gtakit ファイルのみインポートできます",
+".gtakit 파일만 가져올 수 있습니다"
+],
+"请等当前任务完成后再导入": [
+"Wait for the current task to finish before importing",
+"現在のタスクが終わってからインポートしてください",
+"현재 작업이 끝난 뒤에 가져와 주세요"
+],
+"已拷贝错误信息": [
+"Error details copied",
+"エラー内容をコピーしました",
+"오류 내용을 복사했습니다"
+],
+"正在进行的任务完成后才能关闭": [
+"The window can close once the current task finishes",
+"実行中のタスクが終わるまで閉じられません",
+"진행 중인 작업이 끝나야 닫을 수 있습니다"
+],
+"路面、建筑、室内、物件、植被等大型内容以外部包单独下载，下载后把 .gtakit 文件拖进窗口即可导入。": [
+"Large content such as roads, buildings, interiors, props and vegetation is downloaded separately as external packs. After downloading, drag the .gtakit file into this window to import it.",
+"道路・建物・屋内・小物・植生などの大容量コンテンツは外部パックとして別途ダウンロードします。ダウンロード後、.gtakit ファイルをこのウィンドウにドラッグするとインポートできます。",
+"도로, 건물, 실내, 소품, 식생 등 대용량 콘텐츠는 외부 팩으로 따로 다운로드합니다. 다운로드한 뒤 .gtakit 파일을 이 창으로 끌어다 놓으면 가져올 수 있습니다."
+],
+"试试“雾”“车流”“颜色”": [
+"Try \\u201cfog\\u201d, \\u201ctraffic\\u201d or \\u201ccolor\\u201d",
+"「霧」「交通」「色」で検索してみてください",
+"\\u2018안개\\u2019, \\u2018교통\\u2019, \\u2018색상\\u2019으로 검색해 보세요"
+],
+"可以再安装一次；仍有问题时用「还原原版」，或在 Steam 里验证游戏文件完整性": [
+"Try installing again. If the problem persists, use Restore Vanilla, or verify the integrity of the game files in Steam.",
+"もう一度インストールしてください。解決しない場合は「オリジナルに復元」を使うか、Steam でゲームファイルの整合性を確認してください。",
+"다시 설치해 보세요. 문제가 계속되면 '기본 파일 복원'을 사용하거나 Steam에서 게임 파일 무결성을 확인하세요."
+],
+"安装前的文件备份": [
+"Pre-install File Backup",
+"インストール前のファイルのバックアップ",
+"설치 전 파일 백업"
+],
+"不是原版，是首次安装时游戏里已有的文件": [
+"Not vanilla: the files the game had at first install",
+"オリジナルではなく、初回インストール時にゲームにあったファイルです",
+"원본이 아니라 처음 설치할 때 게임에 있던 파일입니다"
+],
+"还原到备份…": [
+"Restore Backup…",
+"バックアップに戻す…",
+"백업으로 복원…"
+],
+"回到首次安装前的文件": [
+"Return to the files from before the first install",
+"初回インストール前のファイルに戻します",
+"처음 설치하기 전 파일로 되돌립니다"
+],
+"正在还原到备份": [
+"Restoring Backup",
+"バックアップに戻しています",
+"백업으로 복원하는 중"
+],
+"已还原到备份": [
+"Backup Restored",
+"バックアップに戻しました",
+"백업으로 복원했습니다"
+],
+"还原到备份？": [
+"Restore Backup?",
+"バックアップに戻しますか？",
+"백업으로 복원할까요?"
+],
+"备份不是原版，是首次安装时游戏里已有的文件。还原会用它覆盖游戏文件，之后其他工具加的内容和安装器装的功能都会回到那时的状态。": [
+"The backup isn't vanilla; it's the files the game had at first install. Restoring overwrites the game files with it, so content added by other tools and features installed by this installer return to that state.",
+"バックアップはオリジナルではなく、初回インストール時にゲームにあったファイルです。復元するとこのファイルでゲームファイルを上書きし、他のツールで追加した内容もインストーラーで入れた機能も当時の状態に戻ります。",
+"백업은 원본이 아니라 처음 설치할 때 게임에 있던 파일입니다. 복원하면 이 파일로 게임 파일을 덮어쓰며, 다른 도구로 추가한 내용과 설치 프로그램으로 설치한 기능 모두 그때 상태로 돌아갑니다."
+],
+"校验游戏文件": [
+"Verify Game Files",
+"ゲームファイルを検証",
+"게임 파일 검사"
+],
+"关闭后，游戏文件不是原版时只提示，安装时保留其他工具加进 update.rpf 和 update2.rpf 的内容": [
+"When off, non-vanilla game files only trigger a notice, and content other tools added to update.rpf and update2.rpf is kept when installing",
+"オフにすると、ゲームファイルがオリジナルでなくても通知のみとなり、他のツールで update.rpf と update2.rpf に追加した内容はインストール時に保持されます",
+"끄면 게임 파일이 원본이 아니어도 알림만 표시하고, 다른 도구로 update.rpf와 update2.rpf에 추가한 내용은 설치할 때 유지됩니다"
+],
+"不是本安装器安装的，识别不出具体功能。已关闭文件校验，安装时会保留这些改动": [
+"Not installed by this installer, so features can't be identified. File verification is off, so these changes will be kept when installing",
+"このインストーラーで入れたものではないため、機能を特定できません。ファイル検証がオフなので、インストール時にこれらの変更は保持されます",
+"이 설치 프로그램으로 설치한 것이 아니어서 기능을 식별할 수 없습니다. 파일 검사가 꺼져 있어 설치할 때 이 변경 사항은 유지됩니다"
+],
+"游戏版本不符，已关闭校验": [
+"Game version differs; verification is off",
+"ゲームのバージョンが一致しません（検証オフ）",
+"게임 버전 불일치, 검사 꺼짐"
+],
+"去勾选": [
+"Select It",
+"選択する",
+"선택하러 가기"
+],
+"需要安装器": [
+"Requires installer",
+"必要なインストーラー",
+"필요한 설치 프로그램"
+],
+"一次性补丁：导入后立即写入游戏，不会出现在组件列表里": [
+"One-time patch: it is written to the game right after import and won't appear in the component list",
+"一回限りのパッチ：インポート直後にゲームへ書き込まれ、コンポーネント一覧には表示されません",
+"일회성 패치: 가져오는 즉시 게임에 적용되며 구성 요소 목록에는 표시되지 않습니다"
+],
+"基础包只能随安装器一起更新": [
+"The base pack can only be updated together with the installer",
+"基本パックはインストーラーと一緒にしか更新できません",
+"기본 팩은 설치 프로그램과 함께만 업데이트할 수 있습니다"
+],
+"导入": [
+"Import",
+"インポート",
+"가져오기"
+],
+"读取文件": [
+"Reading file",
+"ファイルを読み込み中",
+"파일 읽는 중"
+],
+"还原为原版？": [
+"Restore Vanilla Files?",
+"オリジナルに復元しますか？",
+"기본 파일로 복원할까요?"
+],
+"还原": [
+"Restore",
+"復元",
+"복원"
+]
+}

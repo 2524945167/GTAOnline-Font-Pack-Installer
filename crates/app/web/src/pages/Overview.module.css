@@ -1,0 +1,59 @@
+.hero {
+  margin: var(--sp-2) 0 var(--sp-5);
+}
+.hero h1 {
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.hero p {
+  margin-top: 2px;
+  color: var(--fg-3);
+}
+.pages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-6);
+}
+.page {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 4px 10px;
+  padding: var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--bg-panel);
+  text-align: left;
+  transition: border-color var(--t-fast), background var(--t-fast);
+}
+.page:hover {
+  border-color: var(--line-strong);
+  background: var(--bg-elev);
+}
+.page svg {
+  width: 16px;
+  height: 16px;
+  color: var(--fg-2);
+}
+.page b {
+  font-variant-numeric: tabular-nums;
+}
+.page small {
+  color: var(--fg-3);
+  font-weight: 400;
+}
+.meter {
+  grid-column: 1 / -1;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--line);
+  overflow: hidden;
+}
+.meter i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width var(--t) var(--ease);
+}

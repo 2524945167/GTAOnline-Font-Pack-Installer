@@ -1,0 +1,28 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 4px;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  white-space: nowrap;
+  background: var(--bg-active);
+  color: var(--fg-2);
+}
+.ok {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+.info {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+.bad {
+  background: var(--bad-soft);
+  color: var(--bad);
+}

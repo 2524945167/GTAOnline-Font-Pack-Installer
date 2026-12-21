@@ -1,0 +1,474 @@
+{
+  "base": [
+    "Chinese Font Pack",
+    "Chinese fonts",
+    "中国語フォントパック",
+    "中国語フォント",
+    "중국어 글꼴 팩",
+    "중국어 글꼴"
+  ],
+  "camshake-custom": [
+    "Custom Explosion Shake",
+    "Adjust explosion shake strength and radius; optionally turn explosion shake off",
+    "爆発の揺れをカスタム",
+    "爆発の揺れの強さと範囲を調整し、揺れを無効にすることもできます",
+    "폭발 흔들림 사용자 설정",
+    "폭발 흔들림 강도와 범위를 조절하고 흔들림을 끌 수도 있습니다"
+  ],
+  "no-scars": [
+    "Remove Scars",
+    "No scars remain after injuries heal",
+    "傷跡を除去",
+    "けがが治った後に傷跡が残りません",
+    "흉터 제거",
+    "부상이 회복된 뒤 흉터가 남지 않습니다"
+  ],
+  "playerswitch": [
+    "Fast Session Entry",
+    "Removes the sky-to-ground transition animation",
+    "セッションへの高速参加",
+    "上空からの切り替え演出を省略します",
+    "빠른 세션 입장",
+    "하늘에서 내려오는 전환 연출을 제거합니다"
+  ],
+  "press-e-pickup": [
+    "Press E to Pick Up Weapons",
+    "Weapons on the ground are only picked up when you press E; the pickup range is adjustable",
+    "Eキーで武器を拾う",
+    "地面の武器はEキーを押したときだけ拾います。拾える範囲は調整できます",
+    "E 키로 무기 줍기",
+    "바닥의 무기는 E 키를 눌러야 줍습니다. 줍기 범위를 조정할 수 있습니다"
+  ],
+  "hud-armor-jobs": [
+    "Armor / Map Color",
+    "Shared by the armor bar and blue map icons",
+    "アーマー・マップの色",
+    "アーマーバーと青いマップアイコンで共有します",
+    "방탄복 / 지도 색상",
+    "방탄복 막대와 파란색 지도 아이콘이 함께 사용합니다"
+  ],
+  "hud-banner": [
+    "Media Menu Banner Color",
+    "Recolors the banner at the top of the M interaction menu, keeping the original gradient",
+    "メディアメニューのバナー色",
+    "Mキーのアクションメニュー上部のバナーを指定色にし、元のグラデーションを保ちます",
+    "미디어 메뉴 배너 색상",
+    "M 키 상호 작용 메뉴 상단 배너를 지정한 색으로 바꾸고 원래 그라데이션을 유지합니다"
+  ],
+  "hud-dark": [
+    "Job Theme Color",
+    "The color used for title bars in some job lobbies",
+    "一部ジョブのテーマ色",
+    "一部のジョブロビーのタイトルバーなどで使う色",
+    "일부 작업 테마 색",
+    "일부 작업 로비의 제목 표시줄 등에 쓰이는 색"
+  ],
+  "hud-playerlist": [
+    "Player List",
+    "Regular player rows use your color; CEO, MC and other special rows keep their colors",
+    "プレイヤーリスト",
+    "通常のプレイヤー行を指定色にし、CEO・MCなどの専用行の色は保ちます",
+    "플레이어 목록",
+    "일반 플레이어 행에 지정한 색을 쓰고 CEO, MC 등 전용 행 색상은 유지합니다"
+  ],
+  "hud-rank": [
+    "RP Bar Color",
+    "Color of the RP bar",
+    "RPバーの色",
+    "RPバーの色",
+    "RP 막대 색상",
+    "RP 막대의 색상"
+  ],
+  "hud-slot-friendly": [
+    "Teammate Markers",
+    "Color slot read by teammate markers; full coverage still to be tested in game",
+    "味方マーカー",
+    "味方マーカーが参照する色です。影響範囲はゲーム内で確認中です",
+    "아군 표시",
+    "아군 표시가 읽는 색상 슬롯입니다. 적용 범위는 게임에서 확인 중입니다"
+  ],
+  "hud-slot-green": [
+    "Green (Cash)",
+    "Green slot used by cash; other elements sharing this slot may change too",
+    "緑（現金）",
+    "現金が参照する緑の色です。同じ色を使う他の要素も変わる場合があります",
+    "초록 (현금)",
+    "현금이 읽는 초록 슬롯입니다. 같은 슬롯을 쓰는 다른 요소도 바뀔 수 있습니다"
+  ],
+  "hud-slot-greenlight": [
+    "Bank Balance",
+    "Color of the bank balance display",
+    "銀行残高",
+    "銀行残高の表示色",
+    "은행 잔액",
+    "은행 잔액 표시 색상"
+  ],
+  "hud-slot-waypoint": [
+    "Waypoint",
+    "Color slot read by the waypoint; full coverage still to be tested in game",
+    "ウェイポイント",
+    "ウェイポイントが参照する色です。影響範囲はゲーム内で確認中です",
+    "경유지",
+    "경유지가 읽는 색상 슬롯입니다. 적용 범위는 게임에서 확인 중입니다"
+  ],
+  "hud-wheel": [
+    "Weapon Wheel Color",
+    "Color of the weapon wheel",
+    "武器ホイールの色",
+    "武器ホイールの色",
+    "무기 선택창 색상",
+    "무기 선택창의 색상"
+  ],
+  "menu-landing": [
+    "Streamlined Main Menu",
+    "Removes GTA+ from the main menu; Story Mode first, Online second",
+    "メインメニューの簡略化",
+    "メインメニューからGTA+を除き、ストーリーモード、オンラインの順に並べます",
+    "메인 메뉴 간소화",
+    "메인 메뉴에서 GTA+를 제거하고 스토리 모드, 온라인 순으로 배치합니다"
+  ],
+  "menu-language": [
+    "Change Language In Game",
+    "Switch the game language in Settings > Display",
+    "ゲーム内で言語を変更",
+    "設定 > ディスプレイでゲームの言語を変更できます",
+    "게임 내 언어 변경",
+    "설정 > 디스플레이에서 게임 언어를 바꿀 수 있습니다"
+  ],
+  "menu-targeting": [
+    "Change Targeting Mode In Session",
+    "Lets you switch targeting mode inside a session",
+    "セッション中に照準モードを変更",
+    "セッション中に照準モードを切り替えられます",
+    "세션 중 조준 모드 변경",
+    "세션 안에서 조준 모드를 바꿀 수 있습니다"
+  ],
+  "skip-logos": [
+    "Skip Intro",
+    "Skips the Rockstar intro videos at startup",
+    "イントロをスキップ",
+    "起動時のRockstarのイントロ映像を再生しません",
+    "시작 영상 건너뛰기",
+    "시작할 때 Rockstar 시작 영상을 재생하지 않습니다"
+  ],
+  "lights": [
+    "NVE Lighting",
+    "High-definition lighting",
+    "NVE 照明",
+    "高精細なライティング",
+    "NVE 조명",
+    "고해상도 조명"
+  ],
+  "sky": [
+    "NVE Sky",
+    "Moon and starfield textures",
+    "NVE 空",
+    "月と星空のテクスチャ",
+    "NVE 하늘",
+    "달과 별하늘 텍스처"
+  ],
+  "streetlights": [
+    "NVE Streetlights",
+    "Restores lighting on traffic light poles and makes near and far streetlights neutral white, keeping VisualV weather; lamp glow still to be checked in game",
+    "NVE 街灯",
+    "信号柱の照明を戻し、近景・遠景の街灯を中性白にします。VisualVの天候は保ちます。発光の見え方はゲーム内で確認中です",
+    "NVE 가로등",
+    "신호등 기둥 조명을 되살리고 가로등을 중성 흰색으로 바꿉니다. VisualV 날씨는 유지하며 발광 효과는 게임에서 확인 중입니다"
+  ],
+  "tex-weather": [
+    "NVE Weather",
+    "Rain, snow and fog textures",
+    "NVE 天候",
+    "雨・雪・霧のテクスチャ",
+    "NVE 날씨",
+    "비, 눈, 안개 텍스처"
+  ],
+  "nve": [
+    "NVE",
+    "NaturalVision Enhanced full package (roads not included)",
+    "NVE",
+    "NaturalVision Enhanced 一式（路面を除く）",
+    "NVE",
+    "NaturalVision Enhanced 전체 패키지 (도로 제외)"
+  ],
+  "nve-roads": [
+    "NVE Roads",
+    "High-definition road models and textures (about 2.6 GB, requires the NVE visual style)",
+    "NVE 路面",
+    "高精細な路面モデルとテクスチャ（約2.6 GB、画面スタイル「NVE」が必要）",
+    "NVE 도로",
+    "고해상도 도로 모델과 텍스처 (약 2.6 GB, 화면 스타일 「NVE」 필요)"
+  ],
+  "style-vanilla": [
+    "Vanilla",
+    "Leaves weather, lighting and effects unchanged",
+    "オリジナル",
+    "天候・照明・エフェクトを変更しません",
+    "기본",
+    "날씨, 조명, 효과를 바꾸지 않습니다"
+  ],
+  "style-visualv": [
+    "VisualV",
+    "Sky, lighting and tone for every weather, plus filter tweaks, blizzard fog, fire, ambient occlusion, lens flares and lightning",
+    "VisualV",
+    "天候ごとの空・照明・色調に加え、フィルター、吹雪の霧、炎、環境遮蔽、レンズフレア、雷を調整します",
+    "VisualV",
+    "날씨별 하늘, 조명, 색조와 필터, 눈보라 안개, 불, 앰비언트 오클루전, 렌즈 플레어, 번개를 조정합니다"
+  ],
+  "underwater-clear": [
+    "Clear Underwater",
+    "Almost no underwater fog, maximum view distance, underwater blur removed, and the white daytime light shafts suppressed; works with the vanilla and NVE styles",
+    "クリアな水中",
+    "水中の霧をほぼなくし、視界を最大まで広げ、水中のぼかしをなくし、昼間の白い光の筋を抑えます。オリジナルとNVEの画面スタイルで使えます",
+    "선명한 수중",
+    "수중 안개를 거의 없애고 시야를 최대로 넓히며, 수중 흐림을 없애고 낮의 흰 빛줄기를 줄입니다. 기본과 NVE 화면 스타일에서 사용할 수 있습니다"
+  ],
+  "underwater-clear-vanilla": [
+    "Clear Underwater (Vanilla Waters)",
+    "With the vanilla style, removes the underwater fog, view distance limit and blur that coasts, ports, lakes and rivers add; used together with Clear Underwater",
+    "クリアな水中（オリジナルの水域）",
+    "オリジナルの画面スタイルで、海岸・港・湖・川などの水域が持つ水中の霧、視界の制限、ぼかしを取り除きます。クリアな水中と一緒に使います",
+    "선명한 수중 (기본 수역)",
+    "기본 화면 스타일에서 해안, 항구, 호수, 강 등 수역에 있는 수중 안개, 시야 제한, 흐림을 없앱니다. 선명한 수중과 함께 사용합니다"
+  ],
+  "underwater-superclean-visualv": [
+    "VV Super Clear Underwater",
+    "Clearer underwater view with less underwater fog",
+    "VV スーパークリア水中",
+    "水中の視界をより澄ませ、水中の霧を減らします",
+    "VV 초선명 수중",
+    "더 투명한 수중 시야와 줄어든 수중 안개"
+  ],
+  "traffic-custom": [
+    "Custom Traffic",
+    "Every value is a multiplier of vanilla; 1 means vanilla",
+    "交通量をカスタム",
+    "各項目はオリジナルに対する倍率で、1がオリジナルです",
+    "교통량 사용자 설정",
+    "각 항목은 기본 대비 배율이며 1이 기본입니다"
+  ],
+  "traffic-none": [
+    "No Traffic or Police",
+    "No NPC vehicles spawn on roads and no police are dispatched when wanted",
+    "交通・警察なし",
+    "道路にNPC車両が出現せず、手配中も警察が派遣されません",
+    "교통·경찰 없음",
+    "도로에 NPC 차량이 생성되지 않고 수배 중에도 경찰이 출동하지 않습니다"
+  ],
+  "traffic-vanilla": [
+    "Vanilla Traffic and Police",
+    "Leaves traffic and wanted levels unchanged",
+    "オリジナルの交通と警察",
+    "交通量と手配を変更しません",
+    "기본 교통과 경찰",
+    "교통량과 수배를 바꾸지 않습니다"
+  ],
+  "traffic-variant-exotic": [
+    "DLC Traffic (Exotic Exports)",
+    "Only the 100 Exotic Exports models spawn on roads and in parking lots",
+    "DLC交通（エキゾチック輸出車）",
+    "道路と駐車場にはエキゾチック輸出対象の100車種のみ出現します",
+    "DLC 교통 (수출 차량)",
+    "도로와 주차장에 수출 대상 100종 차량만 생성됩니다"
+  ],
+  "traffic-variant-nm": [
+    "DLC Traffic",
+    "DLC vehicles appear on roads and in parking lots",
+    "DLC交通",
+    "道路と駐車場にDLC車両が出現します",
+    "DLC 교통",
+    "도로와 주차장에 DLC 차량이 등장합니다"
+  ],
+  "traffic-variant-vanilla": [
+    "Vanilla Vehicles",
+    "Leaves the spawned vehicle types unchanged",
+    "オリジナルの車種",
+    "出現する車種を変更しません",
+    "기본 차종",
+    "생성되는 차량 종류를 바꾸지 않습니다"
+  ],
+  "clouds-night": [
+    "No Clouds at Night",
+    "No clouds from 9 PM to 5 AM, including cloud layers",
+    "夜間の雲なし",
+    "21時から5時まで雲層を含めて雲が出ません",
+    "야간 구름 없음",
+    "오후 9시부터 오전 5시까지 구름층을 포함해 구름이 없습니다"
+  ],
+  "clouds-pro": [
+    "Volumetric Sky Clouds",
+    "Removes all cloud hat textures and keeps sky clouds thickened per weather: clear skies, thick clouds when cloudy, low layers in rain",
+    "立体的な空の雲",
+    "雲のテクスチャを除き、空の雲を天候に応じて厚くします。晴天は雲なし、曇りは厚く、雨天は低い雲",
+    "입체적인 하늘 구름",
+    "구름 텍스처를 모두 제거하고 날씨에 따라 하늘 구름을 두껍게 합니다. 맑은 날은 구름 없음, 흐린 날은 두껍게, 비 오는 날은 낮게"
+  ],
+  "clouds-sunny": [
+    "No Clouds in Clear Weather",
+    "No sky clouds or cloud layers all day in clear and sunny weather",
+    "晴天の雲なし",
+    "晴れの天候では終日、空の雲と雲層をなくします",
+    "맑은 날 구름 없음",
+    "맑은 날씨에는 하루 종일 하늘 구름과 구름층이 없습니다"
+  ],
+  "clouds-vanilla": [
+    "Vanilla Clouds",
+    "In rain and overcast weather one of 4 cloud layers appears at random, as in vanilla",
+    "オリジナルの雲",
+    "雨と曇りの天候では4種類の雲層からランダムに出現します（オリジナルと同じ）",
+    "기본 구름",
+    "비와 흐린 날씨에 4종류의 구름층 중 하나가 무작위로 나타납니다 (기본과 동일)"
+  ],
+  "crx-roads": [
+    "ChromatiX Roads",
+    "ChromatiX Enhanced high-resolution road textures (about 3.3 GB, 511 YTD textures)",
+    "ChromatiX 路面",
+    "ChromatiX Enhanced の高解像度路面テクスチャ（約3.3 GB、YTD テクスチャ 511 個）",
+    "ChromatiX 도로",
+    "ChromatiX Enhanced 고해상도 도로 텍스처 (약 3.3 GB, YTD 텍스처 511개)"
+  ],
+  "rweu-dust": [
+    "RWEU Dynamic Dust",
+    "Sandy Shores dust hugs the ground, drifts with the wind and is visible from afar; no longer lit orange after dusk (clear, cloudy, overcast and smog)",
+    "RWEU 動的な砂塵",
+    "サンディショアズの砂塵が地表に沿って風で流れ、遠くからも見えます。夕暮れ後にオレンジ色に照らされなくなります（晴れ・曇り・どんより・スモッグ）",
+    "RWEU 동적 모래먼지",
+    "샌디 쇼어스의 모래먼지가 지면을 따라 바람에 날리고 멀리서도 보입니다. 해질녘 이후 주황색으로 비치지 않습니다 (맑음, 구름, 흐림, 스모그)"
+  ],
+  "rweu-particles": [
+    "RWEU Rain and Mist Particles",
+    "Larger ground splashes, denser shower mist, brighter fireflies and pollen; raindrops stay vanilla (Realistic Weather Effects Unleashed by Foxy_Oxy)",
+    "RWEU 雨と霧の粒子",
+    "地面の水しぶきを大きく、にわか雨の霧を濃く、ホタルと花粉を明るくします。雨粒はオリジナルのままです（Realistic Weather Effects Unleashed、作者 Foxy_Oxy）",
+    "RWEU 비와 안개 입자",
+    "지면 물보라를 키우고 소나기 안개를 짙게, 반딧불이와 꽃가루를 밝게 합니다. 빗방울은 기본 그대로입니다 (Realistic Weather Effects Unleashed, 제작 Foxy_Oxy)"
+  ],
+  "rweu-thunderwind": [
+    "RWEU Strong Thunderstorm Wind",
+    "Stronger wind in thunderstorms so trees and rain sway more",
+    "RWEU 雷雨の強風",
+    "雷雨時の風を強め、木と雨の揺れを大きくします",
+    "RWEU 뇌우 강풍",
+    "뇌우 때 바람을 강하게 해 나무와 빗줄기가 더 크게 흔들립니다"
+  ],
+  "tweak-fog": [
+    "No Fog",
+    "Turns off fog and distant haze, including the fog in the casino vault tunnel",
+    "霧なし",
+    "霧と遠景のもやを無効にします。カジノ金庫トンネルの霧も含みます",
+    "안개 없음",
+    "안개와 원경 연무를 끕니다. 카지노 금고 터널 안개도 포함합니다"
+  ],
+  "tweak-fog-casino": [
+    "No Casino Fog",
+    "Turns off the fog in the casino vault tunnel",
+    "カジノの霧なし",
+    "カジノ金庫トンネルの霧を無効にします",
+    "카지노 안개 없음",
+    "카지노 금고 터널의 안개를 끕니다"
+  ],
+  "tweak-fog-vanilla": [
+    "No Fog (Vanilla)",
+    "Turns off fog and distant haze, including the fog in the casino vault tunnel",
+    "霧なし（オリジナル）",
+    "霧と遠景のもやを無効にします。カジノ金庫トンネルの霧も含みます",
+    "안개 없음 (기본)",
+    "안개와 원경 연무를 끕니다. 카지노 금고 터널 안개도 포함합니다"
+  ],
+  "tweak-night": [
+    "Brighter Nights",
+    "Raises night ambient light and exposure and restores vanilla moon brightness",
+    "夜間を明るく",
+    "夜間の環境光と露出を上げ、月の明るさをオリジナルに戻します",
+    "야간 밝기 증가",
+    "밤의 주변광과 노출을 높이고 달 밝기를 기본으로 되돌립니다"
+  ],
+  "tweak-no-combat-camera-filters": [
+    "Remove Combat Camera Filters",
+    "Removes the filters on helicopter gun cameras",
+    "武装カメラのフィルターを除去",
+    "ヘリの機銃カメラのフィルターを除去します",
+    "무장 카메라 필터 제거",
+    "헬리콥터 기관포 카메라의 필터를 제거합니다"
+  ],
+  "tweak-no-scope-filters": [
+    "Remove Scope and Binocular Filters",
+    "Removes the filters on sniper scopes",
+    "スコープと双眼鏡のフィルターを除去",
+    "スナイパースコープのフィルターを除去します",
+    "조준경 및 쌍안경 필터 제거",
+    "저격 조준경의 필터를 제거합니다"
+  ],
+  "tweak-no-security-camera-filters": [
+    "Remove Security Camera Filters",
+    "Removes the filters on security cameras",
+    "監視カメラのフィルターを除去",
+    "監視カメラのフィルターを除去します",
+    "감시 카메라 필터 제거",
+    "감시 카메라의 필터를 제거합니다"
+  ],
+  "tweak-no-spectator-filters": [
+    "Remove Spectator Filters",
+    "Removes the filters while spectating other players",
+    "観戦フィルターを除去",
+    "他のプレイヤーを観戦するときのフィルターを除去します",
+    "관전 필터 제거",
+    "다른 플레이어를 관전할 때의 필터를 제거합니다"
+  ],
+  "tweak-nohalloween": [
+    "Remove Halloween Filters",
+    "Halloween, Halloween rain and Halloween snow become regular clear, rain and snow",
+    "ハロウィンのフィルターを除去",
+    "ハロウィン・ハロウィンの雨・ハロウィンの雪を通常の晴れ・雨・雪にします",
+    "핼러윈 필터 제거",
+    "핼러윈, 핼러윈 비, 핼러윈 눈 날씨를 일반 맑음, 비, 눈으로 바꿉니다"
+  ],
+  "hud-low-health": [
+    "Low Health Red",
+    "The red the health bar flashes when nearly empty (HUD_COLOUR_RED). Red map icons and red hint text change too; items borrowing red stay vanilla.",
+    "低体力の赤",
+    "体力が残りわずかのときに点滅する赤（HUD_COLOUR_RED）。赤いマップアイコンと赤いヒント文字も変わります。赤を借りている項目は元のままです。",
+    "낮은 체력 빨간색",
+    "체력이 거의 없을 때 깜박이는 빨간색 (HUD_COLOUR_RED). 빨간색 지도 아이콘과 빨간색 안내 문구도 함께 바뀌며, 빨간색을 빌려 쓰는 항목은 원래대로 유지됩니다."
+  ],
+  "hud-slot-yellow": [
+    "Special Vehicle Bar",
+    "Yellow of the special vehicle ability bar (HUD_COLOUR_YELLOW). Yellow map icons and yellow hint text change too; the objective route and other items borrowing yellow stay vanilla.",
+    "特殊車両のゲージ",
+    "特殊車両のアビリティゲージの黄色（HUD_COLOUR_YELLOW）。黄色のマップアイコンと黄色のヒント文字も変わります。目的地ルートなど黄色を借りている項目は元のままです。",
+    "특수 차량 게이지",
+    "특수 차량 능력 게이지의 노란색 (HUD_COLOUR_YELLOW). 노란색 지도 아이콘과 노란색 안내 문구도 함께 바뀌며, 목표 경로 등 노란색을 빌려 쓰는 항목은 원래대로 유지됩니다."
+  ],
+  "web-zh-hans": [
+    "Web Pages in Chinese (Simplified)",
+    "Translates 68 in-game websites into Simplified Chinese. Set the game language to Simplified Chinese.",
+    "ウェブページ中国語化（簡体字）",
+    "ゲーム内の 68 サイトを簡体字中国語に翻訳します。ゲーム言語を簡体字中国語にしてください。",
+    "웹페이지 중국어화 (간체)",
+    "게임 속 68개 웹사이트를 중국어 간체로 번역합니다. 게임 언어를 중국어 간체로 설정하세요."
+  ],
+  "web-zh-hant": [
+    "Web Pages in Chinese (Traditional)",
+    "Translates 68 in-game websites into Traditional Chinese. Set the game language to Traditional Chinese.",
+    "ウェブページ中国語化（繁体字）",
+    "ゲーム内の 68 サイトを繁体字中国語に翻訳します。ゲーム言語を繁体字中国語にしてください。",
+    "웹페이지 중국어화 (번체)",
+    "게임 속 68개 웹사이트를 중국어 번체로 번역합니다. 게임 언어를 중국어 번체로 설정하세요."
+  ],
+  "traffic-vigilante-only": [
+    "Vigilante Cars",
+    "?!Vigilante!?",
+    "ヴィジランテ車種",
+    "?!ヴィジランテ!?",
+    "비질란테 차종",
+    "?!비질란테!?"
+  ],
+  "traffic-cars-custom": [
+    "Custom Vehicles",
+    "Pick the vehicles that spawn on the streets from every vehicle in the game",
+    "カスタム車種",
+    "ゲーム内の全車両から、街に出現する車両を選びます",
+    "사용자 지정 차종",
+    "게임의 모든 차량 중에서 거리에 생성될 차량을 고릅니다"
+  ]
+}

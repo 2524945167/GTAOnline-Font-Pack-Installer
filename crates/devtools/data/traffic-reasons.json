@@ -1,0 +1,23 @@
+{
+  "non_road_type": {
+    "zh_CN": "该载具类型不是路面车辆，游戏车流系统不会在道路上刷新。",
+    "zh_TW": "該載具類型不是路面車輛，遊戲車流系統不會在道路上刷新。",
+    "en": "This vehicle type is not a road vehicle and is excluded from ambient road traffic by the game.",
+    "jp": "この乗り物の種別は路上車両ではないため、ゲームの交通システムにより路上に出現しません。",
+    "ko": "이 이동 수단 유형은 도로 차량이 아니어서 게임 교통 시스템이 도로에 생성하지 않습니다."
+  },
+  "no_carvariations": {
+    "zh_CN": "该车辆缺少有效的配色配置，车流系统会因配色上限为 0 而跳过刷新。",
+    "zh_TW": "該車輛缺少有效的配色設定，車流系統會因配色上限為 0 而跳過刷新。",
+    "en": "This vehicle has no valid colour variations, so the traffic system skips it with a colour-cap of 0.",
+    "jp": "この車両には有効なカラーバリエーションがないため、上限 0 により交通システムから除外されます。",
+    "ko": "이 차량은 유효한 색상 변형이 없어 색상 상한 0으로 인해 교통 생성에서 제외됩니다."
+  },
+  "unpatchable_meta": {
+    "zh_CN": "该车辆存在阻止路面刷出的原版限制，且生效的 vehicles.meta 无法通过 update.rpf 补丁安全修复。",
+    "zh_TW": "該車輛存在阻止路面刷出的原版限制，且生效的 vehicles.meta 無法透過 update.rpf 補丁安全修復。",
+    "en": "This vehicle has a vanilla ambient-traffic restriction whose effective vehicles.meta cannot be safely patched via update.rpf.",
+    "jp": "この車両には路上出現を阻む純正制限があり、有効な vehicles.meta を update.rpf パッチで安全に修正できません。",
+    "ko": "이 차량에는 도로 생성을 막는 순정 제한이 있으며 유효한 vehicles.meta를 update.rpf 패치로 안전하게 수정할 수 없습니다."
+  }
+}

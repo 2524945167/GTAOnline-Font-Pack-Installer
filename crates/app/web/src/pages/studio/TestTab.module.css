@@ -1,0 +1,73 @@
+.wait {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--fg-3);
+}
+.spin {
+  width: 15px;
+  height: 15px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.summary svg {
+  width: 16px;
+  height: 16px;
+}
+.problem,
+.note {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r);
+  font-size: var(--fs-sm);
+  user-select: text;
+}
+.problem {
+  background: var(--bad-soft);
+}
+.note {
+  background: var(--warn-soft);
+}
+.files {
+  margin: var(--sp-2) 0 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--bg-panel);
+}
+.files li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 6px var(--sp-3);
+}
+.files li + li {
+  border-top: 1px solid var(--line);
+}
+.kind {
+  flex: none;
+  width: 32px;
+  font-size: var(--fs-xs);
+  color: var(--fg-3);
+}
+.files code {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: var(--fs-sm);
+  word-break: break-all;
+}
